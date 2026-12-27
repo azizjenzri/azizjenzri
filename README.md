@@ -5,6 +5,9 @@
 I'm in the second year of the engineering cycle at EPI Digital School in Tunisia, with a bachelor's background in electronics and automation (EEA, ISSAT Sousse). I build applied AI products end to end, from the model to the interface people use.
 
 [LinkedIn](https://www.linkedin.com/in/medazizjenzri/)
+[MyPortfolio](https://azizjenzri.github.io/)
+
+
 
 ## Experience
 
